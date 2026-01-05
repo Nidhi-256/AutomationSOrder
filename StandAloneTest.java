@@ -20,7 +20,7 @@ public class StandAloneTest
     public static void main(String[] args) throws InterruptedException
     {
         // TODO Auto-generated method stub
-
+        //Added a new comment
         String productName = "ZARA COAT 3";
         WebDriverManager.chromedriver().setup();
         WebDriver driver = new ChromeDriver();
